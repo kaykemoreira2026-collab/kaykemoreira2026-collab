@@ -72,7 +72,7 @@ e desenvolver soluções tecnológicas para problemas reais.
 ## 🛠️ Ferramentas e plataformas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,supabase"/>
 </p>
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
